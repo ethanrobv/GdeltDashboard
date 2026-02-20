@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GdeltDashboard.Api", "GdeltDashboard.Api\GdeltDashboard.Api.csproj", "{AD791C4C-6497-4AC3-B8B8-99C63C51408D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD791C4C-6497-4AC3-B8B8-99C63C51408D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD791C4C-6497-4AC3-B8B8-99C63C51408D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD791C4C-6497-4AC3-B8B8-99C63C51408D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD791C4C-6497-4AC3-B8B8-99C63C51408D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

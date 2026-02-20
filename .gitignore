@@ -1,0 +1,35 @@
+# .NET
+bin/
+obj/
+[Oo]bj/
+[Bb]in/
+*.user
+*.userosscache
+*.sln.docstates
+/packages/
+TestResults/
+
+# Entity Framework
+Migrations/*.Designer.cs
+
+# Local Configuration and Secrets
+appsettings.Development.json
+Properties/launchSettings.json
+
+# IDE - Rider / ReSharper / VS
+.idea/
+.vs/
+*.DotSettings.user
+riderModule.iml
+_ReSharper.Caches/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
